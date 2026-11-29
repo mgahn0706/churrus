@@ -91,7 +91,7 @@ export const circusClues: ClueType[] = [
     y: 24.213,
     image: "/image/scenario/circus/clues/scene.svg",
     description:
-      "거대한 창을 통해 무대에서도 VIP실 내부를 충분히 볼 수 있을 것 같다. 천장은 뚫려 있다. (무대를 바라보는 유리창 너머로 비밀공간이 보이는 사진)",
+      "거대한 창을 통해 무대에서도 VIP실 내부를 충분히 볼 수 있을 것 같다. 천장은 뚫려 있다.",
     type: "additional",
     place: 7,
     referenceId: "4-a",
