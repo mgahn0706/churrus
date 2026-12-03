@@ -8,6 +8,19 @@ export const loadPlayroomKit = async (): Promise<PlayroomModule> => {
   return await import("playroomkit");
 };
 
+export const getPlayroomGameId = () =>
+  process.env.NEXT_PUBLIC_PLAYROOM_GAME_ID || "suspect-realtime-vote";
+
+export const getPlayroomConnectionError = (error: unknown, fallback: string) => {
+  const message = error instanceof Error ? error.message : String(error);
+
+  if (/QUOTA_EXCEEDED|Daily Quota Exceeded/i.test(message)) {
+    return "투표 서비스의 일일 사용 한도를 초과했습니다. 관리자에게 문의해 주세요.";
+  }
+
+  return fallback;
+};
+
 export const withPlayroomTimeout = async <T,>(
   promise: Promise<T>,
   ms: number

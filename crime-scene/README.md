@@ -67,3 +67,4 @@ The `bee`, `anagram`, `puzzle`, and `connections` scripts are content generation
 | --- | --- |
 | `GOOGLE_SITE_VERIFICATION` | Adds a Google site verification tag to page metadata |
 | `PSYCHIC_ADMIN_SESSION_SECRET` | Sets the session signing secret for the psychic admin page |
+| `NEXT_PUBLIC_PLAYROOM_GAME_ID` | Playroom developer portal game ID for live voting. Set this in the deployment environment and redeploy. If unset, voting uses the legacy `suspect-realtime-vote` ID. Playroom account quotas still apply. |

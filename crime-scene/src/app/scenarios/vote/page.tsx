@@ -7,6 +7,8 @@ import { Suspense, useEffect, useState } from "react";
 
 import {
   getPlayroomVoteLockedStateKey,
+  getPlayroomConnectionError,
+  getPlayroomGameId,
   getPlayroomVoteStateKey,
   getPlayroomVoteSuspectsStateKey,
   loadPlayroomKit,
@@ -51,7 +53,7 @@ function SuspectVoteContent() {
         nextPlayroomModule.insertCoin({
           skipLobby: true,
           roomCode,
-          gameId: "suspect-realtime-vote",
+          gameId: getPlayroomGameId(),
         }),
         6000,
       );
@@ -83,8 +85,8 @@ function SuspectVoteContent() {
       );
       setPlayroomModule(nextPlayroomModule);
       setIsReady(true);
-    } catch {
-      setPageError("투표방 연결 실패");
+    } catch (error) {
+      setPageError(getPlayroomConnectionError(error, "투표방 연결 실패"));
       setPlayroomModule(null);
       setIsReady(false);
     } finally {

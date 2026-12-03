@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from "react";
 
 import {
   clearPlayroomRoomHash,
+  getPlayroomConnectionError,
+  getPlayroomGameId,
   getPlayroomVoteJoinUrl,
   getPlayroomVoteLockedStateKey,
   getPlayroomVoteStateKey,
@@ -192,7 +194,7 @@ export const useSuspectVoteModal = ({
       nextPlayroomModule.insertCoin({
         skipLobby: true,
         roomCode: nextRoomCode,
-        gameId: "suspect-realtime-vote",
+        gameId: getPlayroomGameId(),
       }),
       6000
     );
@@ -233,7 +235,7 @@ export const useSuspectVoteModal = ({
     await withPlayroomTimeout(
       nextPlayroomModule.insertCoin({
         skipLobby: true,
-        gameId: "suspect-realtime-vote",
+        gameId: getPlayroomGameId(),
         defaultStates: {
           [getPlayroomVoteLockedStateKey()]: false,
           [getPlayroomVoteSuspectsStateKey()]: suspects.map((suspect) => ({
@@ -283,8 +285,8 @@ export const useSuspectVoteModal = ({
       }
 
       await createFreshRoom();
-    } catch {
-      setRoomError("투표 방 생성 실패");
+    } catch (error) {
+      setRoomError(getPlayroomConnectionError(error, "투표 방 생성 실패"));
       setPlayroomModule(null);
       if (!playroomModule) {
         setRoomCode(null);
@@ -308,9 +310,9 @@ export const useSuspectVoteModal = ({
     try {
       clearLocalRoomState({ preserveOpeningState: true });
       await createFreshRoom();
-    } catch {
-      setRoomError("투표 방 생성 실패");
+    } catch (error) {
       clearLocalRoomState({ preserveOpeningState: true });
+      setRoomError(getPlayroomConnectionError(error, "투표 방 생성 실패"));
       setPlayroomModule(null);
       setRoomCode(null);
     }
