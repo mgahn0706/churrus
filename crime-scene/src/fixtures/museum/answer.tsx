@@ -6,7 +6,7 @@ export const museumAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "museum",
   reveal: createScenarioReveal({
     culprit: "강컨서",
-    imageSrc: "/image/scenario/museum/museum-reveal.png",
+    imageSrc: "/image/scenario/museum/museum-reveal.webp",
     methodText: "자료실에 있던 피해자를 몽둥이로 때려 살해하고 전시실로 이동시켜 동기를 숨김",
     motiveText: "박물관의 공금을 횡령한 사실을 피해자가 알게 되어 입막음을 위해",
     targetText: "도투어를 살해한 범인이",

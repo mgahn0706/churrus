@@ -40,7 +40,7 @@ The catalog lives at `/scenarios`. A scenario's game page is `/scenarios/scenari
 
 1. Add or update the scenario entry in `src/fixtures/index.ts`. Its `id`, `gameType`, `places`, and image paths determine how the scenario is loaded.
 2. Keep the scenario content in `src/fixtures/<id>/` and connect it from `src/app/scenarios/scenario/<id>/page.tsx` using the matching scenario factory.
-3. Put public assets under `public/image/scenario/<id>/`. Clue game maps use `map/<id>-<place>.png`, where `<place>` matches an entry in the catalog's `places` array.
+3. Put public assets under `public/image/scenario/<id>/`. Clue game maps use `map/<id>-<place>.webp`, where `<place>` matches an entry in the catalog's `places` array.
 4. For clue games, define each clue in its fixture with an ID, image, description, and `x`/`y` percentage coordinates. A basic clue's `place` is a map name; an additional clue's `place` is its parent clue's numeric ID. Define transitions between maps in `movePlaceButtons`.
 5. Run the checks below. `createClueScenario` validates clue IDs, parent links, map names, transitions, and interrogation references at load time.
 

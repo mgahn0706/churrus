@@ -54,7 +54,7 @@
         id: "p1-evidence-a",
         title: "획득할 단서",
         description: "조사 후 단서함에 표시할 내용",
-        image: "/image/scenario/psychic/clue/example.png",
+        image: "/image/scenario/psychic/clue/example.webp",
       },
     },
   ],

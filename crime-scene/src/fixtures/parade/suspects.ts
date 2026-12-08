@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const paradeSuspects: SuspectType[] = [
   {
     name: "신감독",
-    image: "/image/scenario/parade/profile/shin_gd.png",
+    image: "/image/scenario/parade/profile/shin_gd.webp",
     age: 43,
     gender: "male",
     job: "퍼레이드 감독",
@@ -16,7 +16,7 @@ export const paradeSuspects: SuspectType[] = [
   },
   {
     name: "박관객",
-    image: "/image/scenario/parade/profile/park_gg.png",
+    image: "/image/scenario/parade/profile/park_gg.webp",
     age: 59,
     gender: "male",
     job: "관객",
@@ -29,7 +29,7 @@ export const paradeSuspects: SuspectType[] = [
   },
   {
     name: "윤기자",
-    image: "/image/scenario/parade/profile/yoon_gj.png",
+    image: "/image/scenario/parade/profile/yoon_gj.webp",
     age: 31,
     gender: "female",
     job: "기자",
@@ -42,7 +42,7 @@ export const paradeSuspects: SuspectType[] = [
   },
   {
     name: "한캔들",
-    image: "/image/scenario/parade/profile/han_cd.png",
+    image: "/image/scenario/parade/profile/han_cd.webp",
     age: 27,
     gender: "female",
     job: "퍼레이드 배우",
@@ -58,7 +58,7 @@ export const paradeSuspects: SuspectType[] = [
 export const paradeVictims: VictimType[] = [
   {
     name: "주배우",
-    image: "/image/scenario/parade/profile/joo_bw.png",
+    image: "/image/scenario/parade/profile/joo_bw.webp",
     age: 28,
     gender: "male",
     job: "퍼레이드 배우",

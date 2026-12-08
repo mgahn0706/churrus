@@ -33,7 +33,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     title: "스타트업 살인사건",
     englishTitle: "Murder at the Startup",
     creators: ["안민규"],
-    backgroundImage: "/image/scenario/startup/startup-main.png",
+    backgroundImage: "/image/scenario/startup/startup-main.webp",
     id: "startup",
     isInDevelopment: false,
     histories: ["2023년 7월 정기모임", "2025년 4월 정기모임"],
@@ -51,7 +51,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     gameType: "TEXT",
     emoji: "🏫",
     histories: ["2023년 10월 정기모임", "2024년 3월 OT", "2026년 9월 OT"],
-    backgroundImage: "/image/scenario/school/school-main.png",
+    backgroundImage: "/image/scenario/school/school-main.webp",
     id: "school",
     isInDevelopment: false,
     places: ["2F", "3F"],
@@ -65,7 +65,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder at the Jahayeon Pond",
     creators: ["안민규"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/jahayeon/jahayeon-main.png",
+    backgroundImage: "/image/scenario/jahayeon/jahayeon-main.webp",
     id: "jahayeon",
     isInDevelopment: false,
     histories: ["2023년 1월 2차 정기모임", "2025년 10월 정기모임"],
@@ -81,7 +81,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["강재호", "고재준", "김지훈", "김현준", "안민규"],
     gameType: "TEXT",
     emoji: "🎭",
-    backgroundImage: "/image/scenario/dure/dure-main.png",
+    backgroundImage: "/image/scenario/dure/dure-main.webp",
     id: "dure",
     isInDevelopment: false,
     histories: ["2023년 5월 추러스 문화행사", "2025년 12월 정기모임"],
@@ -96,7 +96,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder at the Churrus Museum",
     creators: ["김지훈", "안민규"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/museum/museum-main.png",
+    backgroundImage: "/image/scenario/museum/museum-main.webp",
     id: "museum",
     isInDevelopment: false,
     histories: ["2023년 9월 OT"],
@@ -112,7 +112,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder in the Buildings 28 and 301",
     creators: ["안민규"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/serial/serial-main.png",
+    backgroundImage: "/image/scenario/serial/serial-main.webp",
     isInDevelopment: false,
     description: "서울대학교 28동과 301동에서 동시에 사람이 추락사했다.",
     places: ["28", "301"],
@@ -127,7 +127,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder on the Cheongnyong Mountain",
     creators: ["조경아", "김태연", "안민규"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/mountain/mountain-main.png",
+    backgroundImage: "/image/scenario/mountain/mountain-main.webp",
     isInDevelopment: false,
     description: "청룡산 등산로에서 발생한 의문의 추락사건",
     places: ["intersection", "cafe", "entrance"],
@@ -142,7 +142,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["김지훈", "안민규"],
     gameType: "CLUE",
     histories: [],
-    backgroundImage: "/image/scenario/novelist/novelist-main.png",
+    backgroundImage: "/image/scenario/novelist/novelist-main.webp",
     id: "novelist",
     isInDevelopment: false,
     places: ["room", "lounge"],
@@ -158,8 +158,8 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder at the SNU Subway Station",
     creators: ["안민규"],
     gameType: "CLUE",
-    histories: [],
-    backgroundImage: "/image/scenario/subway/subway-main.png",
+    histories: ["2026년 11월 정기모임"],
+    backgroundImage: "/image/scenario/subway/subway-main.webp",
     isInDevelopment: false,
     description: "2020년 4월, 서울대입구역에서 일어난 사망 사건",
     places: ["1F", "B1", "B2"],
@@ -174,7 +174,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["허정", "강재호", "오수진", "안민규"],
     gameType: "CLUE",
     histories: [],
-    backgroundImage: "/image/scenario/clubroom/clubroom-main.png",
+    backgroundImage: "/image/scenario/clubroom/clubroom-main.webp",
     isInDevelopment: false,
     description: "동아리방에서 자고 있는 줄 알았던 회장이 살해된 사건",
     places: ["room", "recycling", "homes"],
@@ -190,7 +190,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     gameType: "TEXT",
     emoji: "🌕",
     histories: ["2026년 겨울 대이동"],
-    backgroundImage: "/image/scenario/bluemoon/bluemoon-main.png",
+    backgroundImage: "/image/scenario/bluemoon/bluemoon-main.webp",
     isInDevelopment: false,
     description: "푸른 달이 뜨는 밤, 한 조선시대 마을에서 벌어진 살인사건",
     places: ["village"],
@@ -203,7 +203,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder of the K-pop Demon Hunters",
     creators: ["김수인", "김태연", "정해찬", "조경아"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/kpop/kpop-main.png",
+    backgroundImage: "/image/scenario/kpop/kpop-main.webp",
     id: "kpop",
     histories: ["2025년 여름 대이동"],
     isInDevelopment: false,
@@ -219,7 +219,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["안민규"],
     gameType: "TEXT",
     emoji: "🏨",
-    backgroundImage: "/image/scenario/hotel/hotel-main.png",
+    backgroundImage: "/image/scenario/hotel/hotel-main.webp",
     id: "hotel",
     histories: [],
     isInDevelopment: false,
@@ -234,7 +234,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     englishTitle: "Murder in the Haunted House",
     creators: ["정해찬", "손주영", "안민규"],
     gameType: "CLUE",
-    backgroundImage: "/image/scenario/ghost/ghost-main.png",
+    backgroundImage: "/image/scenario/ghost/ghost-main.webp",
     id: "ghost",
     histories: [],
     isInDevelopment: false,
@@ -251,7 +251,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["강재호", "고민우", "김태연", "김혜린", "오수진", "안민규"],
     gameType: "CLUE",
     histories: [],
-    backgroundImage: "/image/scenario/box/box-main.png",
+    backgroundImage: "/image/scenario/box/box-main.webp",
     isInDevelopment: false,
     description: "1762년 7월 13일, 뒤주 안에서 시체가 발견되었다.",
     places: ["palace", "market", "abandoned-palace"],
@@ -266,7 +266,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     creators: ["안민규"],
     gameType: "CLUE",
     histories: [],
-    backgroundImage: "/image/scenario/parade/parade-main.png",
+    backgroundImage: "/image/scenario/parade/parade-main.webp",
     isInDevelopment: false,
     description: "또 다른 추추어드벤처에서 펼쳐지는 신비하고 기묘한 살인사건",
     places: ["theme-park", "staff", "storage"],
@@ -282,7 +282,7 @@ export const scenarioCatalog = defineScenarioCatalog([
     gameType: "INTERROGATION",
     emoji: "🔮",
     histories: [],
-    backgroundImage: "/image/scenario/psychic/psychic-main.png",
+    backgroundImage: "/image/scenario/psychic/psychic-main.webp",
     isInDevelopment: false,
     description:
       "초능력 알약을 먹은 아침부터 연구소를 조사하고, 자정의 사건을 추리하라.",
@@ -306,9 +306,10 @@ export const scenarioCatalog = defineScenarioCatalog([
     ],
     gameType: "CLUE",
     histories: [],
-    backgroundImage: "/image/scenario/circus/circus-main.png",
+    backgroundImage: "/image/scenario/circus/circus-main.webp",
     isInDevelopment: false,
-    description: "인간 처형식 무대에서 불타 숨진 서커스 단장. 누가 그를 죽였을까?",
+    description:
+      "인간 처형식 무대에서 불타 숨진 서커스 단장. 누가 그를 죽였을까?",
     places: ["auditorium", "indoor", "outdoor"],
     suspects: circusSuspects,
     victims: [circusVictim],
@@ -338,7 +339,8 @@ export const createClueScenario = (
   content: Pick<
     ClueScenarioType,
     "clues" | "prologue" | "movePlaceButtons" | "additionalQuestions"
-  > & Pick<ClueScenarioType, "interrogations">
+  > &
+    Pick<ClueScenarioType, "interrogations">
 ): ClueScenarioType => {
   const scenario = getScenarioSummary(id);
 
@@ -375,22 +377,36 @@ export const createClueScenario = (
   }
 
   if (content.interrogations?.length) {
-    const referenceIds = new Set(content.clues.map((clue) => clue.referenceId).filter(Boolean));
+    const referenceIds = new Set(
+      content.clues.map((clue) => clue.referenceId).filter(Boolean)
+    );
     const questionIds = new Set<string>();
-    const suspectNames = new Set(scenario.suspects.map((suspect) => suspect.name));
+    const suspectNames = new Set(
+      scenario.suspects.map((suspect) => suspect.name)
+    );
     for (const question of content.interrogations) {
-      if (questionIds.has(question.id) || !suspectNames.has(question.suspectName)) {
+      if (
+        questionIds.has(question.id) ||
+        !suspectNames.has(question.suspectName)
+      ) {
         throw new Error(`Invalid interrogation in ${id}: ${question.id}`);
       }
       questionIds.add(question.id);
       if (referenceIds.has(question.result.referenceId)) {
-        throw new Error(`Duplicate interrogation result in ${id}: ${question.result.referenceId}`);
+        throw new Error(
+          `Duplicate interrogation result in ${id}: ${question.result.referenceId}`
+        );
       }
       referenceIds.add(question.result.referenceId);
     }
     for (const question of content.interrogations) {
       const required = question.requiredReferenceIds;
-      if (required.length < 1 || required.length > 3 || new Set(required).size !== required.length || required.some((referenceId) => !referenceIds.has(referenceId))) {
+      if (
+        required.length < 1 ||
+        required.length > 3 ||
+        new Set(required).size !== required.length ||
+        required.some((referenceId) => !referenceIds.has(referenceId))
+      ) {
         throw new Error(`Invalid interrogation clues in ${id}: ${question.id}`);
       }
     }

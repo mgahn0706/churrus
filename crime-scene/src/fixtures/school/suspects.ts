@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const schoolSuspects: SuspectType[] = [
   {
     name: "손민혜",
-    image: "/image/scenario/school/profile/son_mh.png",
+    image: "/image/scenario/school/profile/son_mh.webp",
     age: 19,
     gender: "female",
     job: "3-1, 화학실험 동아리 기장",
@@ -17,7 +17,7 @@ export const schoolSuspects: SuspectType[] = [
 
   {
     name: "현태민",
-    image: "/image/scenario/school/profile/hyun_tm.png",
+    image: "/image/scenario/school/profile/hyun_tm.webp",
     age: 19,
     gender: "male",
     job: "3-2, 위클리 와부 동아리 기장",
@@ -31,7 +31,7 @@ export const schoolSuspects: SuspectType[] = [
 
   {
     name: "유지현",
-    image: "/image/scenario/school/profile/yu_jh.png",
+    image: "/image/scenario/school/profile/yu_jh.webp",
     age: 19,
     gender: "female",
     job: "3-2, 생명 동아리 부원",
@@ -46,7 +46,7 @@ export const schoolSuspects: SuspectType[] = [
 
 export const schoolVictim: VictimType = {
   name: "박현성",
-  image: "/image/scenario/school/profile/park_hs.png",
+  image: "/image/scenario/school/profile/park_hs.webp",
   age: 19,
   gender: "male",
   job: "3-1, 생명 동아리 기장",

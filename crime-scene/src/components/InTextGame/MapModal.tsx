@@ -48,7 +48,7 @@ export default function MapModal({
               height={isMobileWidth ? 160 : 600}
               priority
               alt="맵 이미지"
-              src={`/image/scenario/${scenarioId}/map/${scenarioId}-${selectedMap}.png`}
+              src={`/image/scenario/${scenarioId}/map/${scenarioId}-${selectedMap}.webp`}
             />
           </TabPanel>
         </>

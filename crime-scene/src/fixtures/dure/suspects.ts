@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const dureSuspects: SuspectType[] = [
   {
     name: "백장훈",
-    image: "/image/scenario/dure/profile/baek_jh.png",
+    image: "/image/scenario/dure/profile/baek_jh.webp",
     age: 27,
     gender: "male",
     job: "추러스 부원",
@@ -17,7 +17,7 @@ export const dureSuspects: SuspectType[] = [
 
   {
     name: "고제준",
-    image: "/image/scenario/dure/profile/gou_jj.png",
+    image: "/image/scenario/dure/profile/gou_jj.webp",
     age: 25,
     gender: "male",
     job: "추러스 임원진",
@@ -31,7 +31,7 @@ export const dureSuspects: SuspectType[] = [
 
   {
     name: "박선재",
-    image: "/image/scenario/dure/profile/park_sj.png",
+    image: "/image/scenario/dure/profile/park_sj.webp",
     age: 25,
     gender: "male",
     job: "추러스 총무",
@@ -44,7 +44,7 @@ export const dureSuspects: SuspectType[] = [
   },
   {
     name: "송가연",
-    image: "/image/scenario/dure/profile/song_gy.png",
+    image: "/image/scenario/dure/profile/song_gy.webp",
     age: 22,
     gender: "female",
     job: "추러스 부원",
@@ -59,7 +59,7 @@ export const dureSuspects: SuspectType[] = [
 
 export const dureVictim: VictimType = {
   name: "이예진",
-  image: "/image/scenario/dure/profile/lee_yj.png",
+  image: "/image/scenario/dure/profile/lee_yj.webp",
   age: 22,
   gender: "female",
   job: "추러스 회장",

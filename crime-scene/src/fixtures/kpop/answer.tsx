@@ -6,7 +6,7 @@ export const kpopAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "kpop",
   reveal: createScenarioReveal({
     culprit: "에덴",
-    imageSrc: "/image/scenario/kpop/kpop-reveal.png",
+    imageSrc: "/image/scenario/kpop/kpop-reveal.webp",
     methodText:
       "이브를 문 뒤에서 밀어 책상 모서리에 부딪히게 한 뒤, 의식을 잃은 이브를 원형 계단까지 끌고 가 아래로 던져 살해했다.",
     motiveText:

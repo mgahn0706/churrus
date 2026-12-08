@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const subwaySuspects: SuspectType[] = [
   {
     name: "전공익",
-    image: "/image/scenario/subway/profile/gi_jeon.png",
+    image: "/image/scenario/subway/profile/gi_jeon.webp",
     age: 25,
     gender: "male",
     job: "지하철 공익근무요원",
@@ -17,7 +17,7 @@ export const subwaySuspects: SuspectType[] = [
 
   {
     name: "전사장",
-    image: "/image/scenario/subway/profile/sj_jeon.png",
+    image: "/image/scenario/subway/profile/sj_jeon.webp",
     age: 51,
     gender: "male",
     job: "추리스 커피 카페 사장",
@@ -30,7 +30,7 @@ export const subwaySuspects: SuspectType[] = [
   },
   {
     name: "홍셰프",
-    image: "/image/scenario/subway/profile/sp_hong.png",
+    image: "/image/scenario/subway/profile/sp_hong.webp",
     age: 28,
     gender: "female",
     job: "킷사샤울 셰프",
@@ -43,7 +43,7 @@ export const subwaySuspects: SuspectType[] = [
   },
   {
     name: "하승객",
-    image: "/image/scenario/subway/profile/sg_ha.png",
+    image: "/image/scenario/subway/profile/sg_ha.webp",
     age: 20,
     gender: "female",
     job: "대학생",
@@ -58,7 +58,7 @@ export const subwaySuspects: SuspectType[] = [
 
 export const subwayVictim: VictimType = {
   name: "정보건",
-  image: "/image/scenario/subway/profile/bg_jeong.png",
+  image: "/image/scenario/subway/profile/bg_jeong.webp",
   age: 27,
   gender: "female",
   job: "보건소 위생과 조사관",

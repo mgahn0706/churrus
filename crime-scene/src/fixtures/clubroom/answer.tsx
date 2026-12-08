@@ -5,7 +5,7 @@ export const clubroomAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "clubroom",
   reveal: createScenarioReveal({
     culprit: "오지인",
-    imageSrc: "/image/scenario/clubroom/clubroom-reveal.png",
+    imageSrc: "/image/scenario/clubroom/clubroom-reveal.webp",
     methodText:
       "주변에 있던 와인병으로 피해자의 머리를 가격해 기절시킨 뒤, 충전기 선으로 목을 졸라 살해했다.",
     motiveText:

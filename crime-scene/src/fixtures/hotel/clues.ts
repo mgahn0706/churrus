@@ -389,7 +389,7 @@ export const hotelClues: ClueData[] = [
     text: "호텔 구조요? 이렇게 되어있어요.",
     from: "박호텔",
     physicalClueId: 1,
-    images: ["/image/scenario/hotel/clues/hotel_structure.png"],
+    images: ["/image/scenario/hotel/clues/hotel_structure.webp"],
   },
   {
     id: 13,
@@ -436,7 +436,7 @@ export const hotelClues: ClueData[] = [
     text: "크롬친화세포종 치료약 관련 임상실험 참가자 명단이에요.",
     from: "조수",
     physicalClueId: 2,
-    images: ["/image/scenario/hotel/clues/clinical_trial_participant_list.png"],
+    images: ["/image/scenario/hotel/clues/clinical_trial_participant_list.webp"],
   },
   {
     id: 22,
@@ -453,7 +453,7 @@ export const hotelClues: ClueData[] = [
     text: "최근 임원생 씨가 받은 안과 진단서입니다. 난시가 생겼다고.",
     from: "조수",
     physicalClueId: 3,
-    images: ["/image/scenario/hotel/clues/ophthalmology_diagnosis.png"],
+    images: ["/image/scenario/hotel/clues/ophthalmology_diagnosis.webp"],
   },
   {
     id: 25,
@@ -491,8 +491,8 @@ export const hotelClues: ClueData[] = [
     from: "조수",
     physicalClueId: 4,
     images: [
-      "/image/scenario/hotel/clues/mortgage_loan_application.png",
-      "/image/scenario/hotel/clues/loan_term_extension_application.png",
+      "/image/scenario/hotel/clues/mortgage_loan_application.webp",
+      "/image/scenario/hotel/clues/loan_term_extension_application.webp",
     ],
   },
   {
@@ -501,8 +501,8 @@ export const hotelClues: ClueData[] = [
     from: "조수",
     physicalClueId: 5,
     images: [
-      "/image/scenario/hotel/clues/conference_badge_front.png",
-      "/image/scenario/hotel/clues/conference_badge_back.png",
+      "/image/scenario/hotel/clues/conference_badge_front.webp",
+      "/image/scenario/hotel/clues/conference_badge_back.webp",
     ],
   },
   {
@@ -575,7 +575,7 @@ export const hotelClues: ClueData[] = [
     text: "여기 홍연구 씨의 요양병원 기록 자료입니다.",
     from: "조수",
     physicalClueId: 6,
-    images: ["/image/scenario/hotel/clues/hong_researcher_medical_record.png"],
+    images: ["/image/scenario/hotel/clues/hong_researcher_medical_record.webp"],
   },
   {
     id: 47,
@@ -627,7 +627,7 @@ export const hotelClues: ClueData[] = [
     text: "이게 오늘 룸메이드 청소 근무 담당표입니다. 404호가, 바뀌어져있네요. 변경 시각은 13일 저녁 6시에요.",
     from: "조수",
     physicalClueId: 7,
-    images: ["/image/scenario/hotel/clues/housekeeping_schedule.png"],
+    images: ["/image/scenario/hotel/clues/housekeeping_schedule.webp"],
   },
   {
     id: 57,
@@ -704,7 +704,7 @@ export const hotelClues: ClueData[] = [
     text: "오늘 컨퍼런스에서 발표될 예정의 논문 첫 페이지 초록이에요. 20년간 축적한 희귀 내분비질환 환자 반응 예측 모델 상용화와 관련된 거죠.",
     from: "조수",
     physicalClueId: 8,
-    images: ["/image/scenario/hotel/clues/paper_first_page.png"],
+    images: ["/image/scenario/hotel/clues/paper_first_page.webp"],
   },
   {
     id: 72,
@@ -817,8 +817,8 @@ export const hotelClues: ClueData[] = [
     from: "조수",
     physicalClueId: 9,
     images: [
-      "/image/scenario/hotel/clues/life_sciences_graduate_admission_certificate.png",
-      "/image/scenario/hotel/clues/pharmacy_graduate_admission_certificate.png",
+      "/image/scenario/hotel/clues/life_sciences_graduate_admission_certificate.webp",
+      "/image/scenario/hotel/clues/pharmacy_graduate_admission_certificate.webp",
     ],
   },
   {
@@ -831,7 +831,7 @@ export const hotelClues: ClueData[] = [
     text: "양연구의 노트북에 있던 입사 예정 확인서에요. 원래 이렇게 내정해서 하나봐요.",
     from: "조수",
     physicalClueId: 10,
-    images: ["/image/scenario/hotel/clues/employment_offer_letter.png"],
+    images: ["/image/scenario/hotel/clues/employment_offer_letter.webp"],
   },
   {
     id: 96,
@@ -843,7 +843,7 @@ export const hotelClues: ClueData[] = [
     text: "호텔 직원 명단이에요. 원래 외부에 공개하면 안되지만, 사건이 일어났으니 보여드려요.",
     from: "조수",
     physicalClueId: 11,
-    images: ["/image/scenario/hotel/clues/hotel_staff_list.png"],
+    images: ["/image/scenario/hotel/clues/hotel_staff_list.webp"],
   },
   {
     id: 98,
@@ -855,14 +855,14 @@ export const hotelClues: ClueData[] = [
     text: "2006년 경에 작성된 사업화 문서에요. 문바이오 측에서 주장하는 자료라서 신빙성이 있는지는 모르겠지만, 일단 이번 사건과 관련이 있을거같아서요 탐정님!",
     from: "조수",
     physicalClueId: 12,
-    images: ["/image/scenario/hotel/clues/business_plan.png"],
+    images: ["/image/scenario/hotel/clues/business_plan.webp"],
   },
   {
     id: 100,
     text: "문실장 가방에서 발견된 간단한 지도에요. 뭔가 많이 표시되어있네요.",
     from: "조수",
     physicalClueId: 13,
-    images: ["/image/scenario/hotel/clues/map.png"],
+    images: ["/image/scenario/hotel/clues/map.webp"],
   },
   {
     id: 101,
@@ -870,8 +870,8 @@ export const hotelClues: ClueData[] = [
     from: "조수",
     physicalClueId: 14,
     images: [
-      "/image/scenario/hotel/clues/chubaldi_park_business_card.png",
-      "/image/scenario/hotel/clues/kpsc_business_card.png",
+      "/image/scenario/hotel/clues/chubaldi_park_business_card.webp",
+      "/image/scenario/hotel/clues/kpsc_business_card.webp",
     ],
   },
   {

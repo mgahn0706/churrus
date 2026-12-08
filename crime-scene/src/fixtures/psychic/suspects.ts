@@ -3,7 +3,7 @@ import type { SuspectType, VictimType } from "@/types";
 export const psychicSuspects: SuspectType[] = [
   {
     name: "실험체 A",
-    image: "/image/scenario/psychic/profile/exp_a.png",
+    image: "/image/scenario/psychic/profile/exp_a.webp",
     age: 22,
     gender: "male",
     job: "실험체",
@@ -13,7 +13,7 @@ export const psychicSuspects: SuspectType[] = [
   },
   {
     name: "실험체 B",
-    image: "/image/scenario/psychic/profile/exp_b.png",
+    image: "/image/scenario/psychic/profile/exp_b.webp",
     age: 24,
     gender: "female",
     job: "실험체",
@@ -23,7 +23,7 @@ export const psychicSuspects: SuspectType[] = [
   },
   {
     name: "실험체 C",
-    image: "/image/scenario/psychic/profile/exp_c.png",
+    image: "/image/scenario/psychic/profile/exp_c.webp",
     age: 25,
     gender: "female",
     job: "실험체",
@@ -36,7 +36,7 @@ export const psychicSuspects: SuspectType[] = [
 
 export const psychicVictim: VictimType = {
   name: "김짜장",
-  image: "/image/scenario/psychic/profile/kim_jj.png",
+  image: "/image/scenario/psychic/profile/kim_jj.webp",
   age: 50,
   gender: "male",
   job: "초능력 연구소장",

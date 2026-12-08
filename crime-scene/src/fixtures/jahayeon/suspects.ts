@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const jahayeonSuspects: SuspectType[] = [
   {
     name: "서여친",
-    image: "/image/scenario/jahayeon/profile/seo_yc.png",
+    image: "/image/scenario/jahayeon/profile/seo_yc.webp",
     age: 21,
     gender: "female",
     job: "피해자의 여자친구",
@@ -16,7 +16,7 @@ export const jahayeonSuspects: SuspectType[] = [
   },
   {
     name: "조노원",
-    image: "/image/scenario/jahayeon/profile/cho_nw.png",
+    image: "/image/scenario/jahayeon/profile/cho_nw.webp",
     age: 23,
     gender: "male",
     job: "일어일문 21학번",
@@ -30,7 +30,7 @@ export const jahayeonSuspects: SuspectType[] = [
 
   {
     name: "이구관",
-    image: "/image/scenario/jahayeon/profile/lee_gg.png",
+    image: "/image/scenario/jahayeon/profile/lee_gg.webp",
     age: 23,
     gender: "male",
     job: "일어일문 21학번",
@@ -43,7 +43,7 @@ export const jahayeonSuspects: SuspectType[] = [
   },
   {
     name: "박경기",
-    image: "/image/scenario/jahayeon/profile/park_gg.png",
+    image: "/image/scenario/jahayeon/profile/park_gg.webp",
     age: 22,
     gender: "male",
     job: "일어일문 21학번",
@@ -58,7 +58,7 @@ export const jahayeonSuspects: SuspectType[] = [
 
 export const jahayeonVictim: VictimType = {
   name: "김하연",
-  image: "/image/scenario/jahayeon/profile/kim_hy.png",
+  image: "/image/scenario/jahayeon/profile/kim_hy.webp",
   age: 22,
   gender: "male",
   job: "일어일문 21학번 과대표",

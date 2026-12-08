@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const kpopSuspects: SuspectType[] = [
   {
     name: "하루",
-    image: "/image/scenario/kpop/profile/haru.png",
+    image: "/image/scenario/kpop/profile/haru.webp",
     age: 21,
     gender: "female",
     job: "HaEvE 멤버",
@@ -16,7 +16,7 @@ export const kpopSuspects: SuspectType[] = [
   },
   {
     name: "석PD",
-    image: "/image/scenario/kpop/profile/seok_pd.png",
+    image: "/image/scenario/kpop/profile/seok_pd.webp",
     age: 42,
     gender: "male",
     job: "방송 PD",
@@ -30,7 +30,7 @@ export const kpopSuspects: SuspectType[] = [
 
   {
     name: "매니",
-    image: "/image/scenario/kpop/profile/mani.png",
+    image: "/image/scenario/kpop/profile/mani.webp",
     age: 28,
     gender: "male",
     job: "HaEvE 매니저",
@@ -43,7 +43,7 @@ export const kpopSuspects: SuspectType[] = [
   },
   {
     name: "에덴",
-    image: "/image/scenario/kpop/profile/eden.png",
+    image: "/image/scenario/kpop/profile/eden.webp",
     age: 24,
     gender: "male",
     job: "Forbidden 멤버",
@@ -56,7 +56,7 @@ export const kpopSuspects: SuspectType[] = [
   },
   {
     name: "아담",
-    image: "/image/scenario/kpop/profile/adam.png",
+    image: "/image/scenario/kpop/profile/adam.webp",
     age: 23,
     gender: "male",
     job: "Forbidden 멤버",
@@ -71,7 +71,7 @@ export const kpopSuspects: SuspectType[] = [
 
 export const kpopVictim: VictimType = {
   name: "이브",
-  image: "/image/scenario/kpop/profile/eve.png",
+  image: "/image/scenario/kpop/profile/eve.webp",
   age: 21,
   gender: "female",
   job: "HaEvE 멤버",

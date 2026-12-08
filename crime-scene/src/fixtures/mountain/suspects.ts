@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const mountainSuspects: SuspectType[] = [
   {
     name: "천람석",
-    image: "/image/scenario/mountain/profile/rs_cheon.png",
+    image: "/image/scenario/mountain/profile/rs_cheon.webp",
     age: 26,
     gender: "male",
     job: "추러스 신입 부원",
@@ -16,7 +16,7 @@ export const mountainSuspects: SuspectType[] = [
   },
   {
     name: "최령신",
-    image: "/image/scenario/mountain/profile/rs_choi.png",
+    image: "/image/scenario/mountain/profile/rs_choi.webp",
     age: 25,
     gender: "male",
     job: "추러스 신입 교육 담당 임원",
@@ -29,7 +29,7 @@ export const mountainSuspects: SuspectType[] = [
   },
   {
     name: "차림솔",
-    image: "/image/scenario/mountain/profile/rs_cha.png",
+    image: "/image/scenario/mountain/profile/rs_cha.webp",
     age: 26,
     gender: "female",
     job: "추러스 가게 알바",
@@ -42,7 +42,7 @@ export const mountainSuspects: SuspectType[] = [
   },
   {
     name: "채린 송",
-    image: "/image/scenario/mountain/profile/cr_song.png",
+    image: "/image/scenario/mountain/profile/cr_song.webp",
     age: 22,
     gender: "female",
     job: "추러스 신입 부원",
@@ -56,7 +56,7 @@ export const mountainSuspects: SuspectType[] = [
 
 export const mountainVictim: VictimType = {
   name: "추리수",
-  image: "/image/scenario/mountain/profile/rs_chu.png",
+  image: "/image/scenario/mountain/profile/rs_chu.webp",
   age: 23,
   gender: "male",
   job: "추러스 회장",

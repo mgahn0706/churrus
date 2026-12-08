@@ -5,7 +5,7 @@ export const startupAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "startup",
   reveal: createScenarioReveal({
     culprit: "김성균",
-    imageSrc: "/image/scenario/startup/startup-reveal.png",
+    imageSrc: "/image/scenario/startup/startup-reveal.webp",
     methodText: "위스키 물약통을 니코틴이 들어있는 물약통으로 바꿔치기해 독살",
     motiveText: "짝사랑하던 한채원이 개인정보를 무단 이용한 사건을 본인에게 덮어씌우려했다.",
     targetText: "한채원을 살해한 범인이",

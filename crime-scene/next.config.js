@@ -24,13 +24,21 @@ const nextConfig = {
       },
       {
         source: "/image/scenario/jjajang/jjajang-main.png",
-        destination: "/image/scenario/psychic/psychic-main.png",
+        destination: "/image/scenario/psychic/psychic-main.webp",
         permanent: true,
       },
       {
         source: "/image/certiciation-card/jjajang.png",
-        destination: "/image/certiciation-card/psychic.png",
+        destination: "/image/certiciation-card/psychic.webp",
         permanent: true,
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/image/:path*\\.png",
+        destination: "/image/:path*.webp",
       },
     ];
   },

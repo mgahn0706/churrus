@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const novelistSuspects: SuspectType[] = [
   {
     name: "윤찬",
-    image: "/image/scenario/novelist/profile/yoon_c.png",
+    image: "/image/scenario/novelist/profile/yoon_c.webp",
     age: 28,
     gender: "male",
     job: "일상 미스터리 작가",
@@ -16,7 +16,7 @@ export const novelistSuspects: SuspectType[] = [
   },
   {
     name: "류인영",
-    image: "/image/scenario/novelist/profile/ryu_iy.png",
+    image: "/image/scenario/novelist/profile/ryu_iy.webp",
     age: 34,
     gender: "female",
     job: "특수설정 미스터리 작가",
@@ -29,7 +29,7 @@ export const novelistSuspects: SuspectType[] = [
   },
   {
     name: "황도경",
-    image: "/image/scenario/novelist/profile/hwang_dg.png",
+    image: "/image/scenario/novelist/profile/hwang_dg.webp",
     age: 31,
     gender: "female",
     job: "역사 미스터리 작가",
@@ -42,7 +42,7 @@ export const novelistSuspects: SuspectType[] = [
   },
   {
     name: "서재승",
-    image: "/image/scenario/novelist/profile/seo_js.png",
+    image: "/image/scenario/novelist/profile/seo_js.webp",
     age: 30,
     gender: "male",
     job: "하드보일드 소설 작가",
@@ -57,7 +57,7 @@ export const novelistSuspects: SuspectType[] = [
 
 export const novelistVictim: VictimType = {
   name: "이환",
-  image: "/image/scenario/novelist/profile/lee_h.png",
+  image: "/image/scenario/novelist/profile/lee_h.webp",
   age: 67,
   gender: "male",
   job: "추리소설계의 거장",

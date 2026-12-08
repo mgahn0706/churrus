@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const serialSuspects: SuspectType[] = [
   {
     name: "권영교",
-    image: "/image/scenario/serial/profile/kwon_yg.png",
+    image: "/image/scenario/serial/profile/kwon_yg.webp",
     age: 23,
     gender: "male",
     job: "영어교육과 22학번",
@@ -16,7 +16,7 @@ export const serialSuspects: SuspectType[] = [
   },
   {
     name: "황새내",
-    image: "/image/scenario/serial/profile/hwang_sn.png",
+    image: "/image/scenario/serial/profile/hwang_sn.webp",
     age: 20,
     gender: "female",
     job: "전기정보공학부 새내기",
@@ -30,7 +30,7 @@ export const serialSuspects: SuspectType[] = [
 
   {
     name: "안친구",
-    image: "/image/scenario/serial/profile/an_cg.png",
+    image: "/image/scenario/serial/profile/an_cg.webp",
     age: 23,
     gender: "female",
     job: "수리과학부 22학번",
@@ -46,7 +46,7 @@ export const serialSuspects: SuspectType[] = [
 export const serialVictims: VictimType[] = [
   {
     name: "여여친",
-    image: "/image/scenario/serial/profile/yeo_yc.png",
+    image: "/image/scenario/serial/profile/yeo_yc.webp",
     age: 23,
     gender: "female",
     job: "화학생물공학부 23학번",
@@ -55,7 +55,7 @@ export const serialVictims: VictimType[] = [
   },
   {
     name: "남남친",
-    image: "/image/scenario/serial/profile/nam_nc.png",
+    image: "/image/scenario/serial/profile/nam_nc.webp",
     age: 23,
     gender: "male",
     job: "수리과학부 23학번",

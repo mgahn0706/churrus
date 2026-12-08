@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const museumSuspects: SuspectType[] = [
   {
     name: "신시장",
-    image: "/image/scenario/museum/profile/shin_sj.png",
+    image: "/image/scenario/museum/profile/shin_sj.webp",
     age: 38,
     gender: "female",
     job: "샤울특별시 시장 후보",
@@ -16,7 +16,7 @@ export const museumSuspects: SuspectType[] = [
   },
   {
     name: "김큐레",
-    image: "/image/scenario/museum/profile/kim_kr.png",
+    image: "/image/scenario/museum/profile/kim_kr.webp",
     age: 41,
     gender: "male",
     job: "박물관 큐레이터",
@@ -30,7 +30,7 @@ export const museumSuspects: SuspectType[] = [
 
   {
     name: "강컨서",
-    image: "/image/scenario/museum/profile/kang_ks.png",
+    image: "/image/scenario/museum/profile/kang_ks.webp",
     age: 49,
     gender: "male",
     job: "박물관 컨서베이터",
@@ -45,7 +45,7 @@ export const museumSuspects: SuspectType[] = [
 
 export const museumVictim: VictimType = {
   name: "도투어",
-  image: "/image/scenario/museum/profile/doh_tu.png",
+  image: "/image/scenario/museum/profile/doh_tu.webp",
   age: 30,
   gender: "male",
   job: "박물관 투어 가이드",

@@ -6,7 +6,7 @@ export const schoolAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "school",
   reveal: createScenarioReveal({
     culprit: "손민혜",
-    imageSrc: "/image/scenario/school/school-reveal.png",
+    imageSrc: "/image/scenario/school/school-reveal.webp",
     methodText:
       "클로로포름으로 마취시킨 후 의료용 고무줄로 교살한 뒤 수면제를 먹여 자살로 위장",
     motiveText: "마약 유통 사실을 들켜 본인의 마약 수급은 물론 생명까지 위험해졌다.",

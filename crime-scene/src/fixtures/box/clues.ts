@@ -6,7 +6,7 @@ export const boxAdditionalQuestions = createAdditionalQuestions([]);
 export const boxClues: ClueType[] = [
   {
     id: 1,
-    image: "/image/scenario/box/clues/box-1.png",
+    image: "/image/scenario/box/clues/box-1.webp",
     title: "뒤주",
     x: 49.5,
     y: 46,
@@ -17,7 +17,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 2,
-    image: "/image/scenario/box/clues/box-2.png",
+    image: "/image/scenario/box/clues/box-2.webp",
     title: "의학 서적",
     x: 20,
     y: 20,
@@ -28,7 +28,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 3,
-    image: "/image/scenario/box/clues/box-3.png",
+    image: "/image/scenario/box/clues/box-3.webp",
     title: "옷",
     x: 20,
     y: 40,
@@ -39,7 +39,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 4,
-    image: "/image/scenario/box/clues/box-4.png",
+    image: "/image/scenario/box/clues/box-4.webp",
     title: "진흙",
     x: 22.811,
     y: 22.211,
@@ -50,7 +50,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 5,
-    image: "/image/scenario/box/clues/box-5.png",
+    image: "/image/scenario/box/clues/box-5.webp",
     title: "내시의 증언",
     x: 50.53,
     y: 10.227,
@@ -61,7 +61,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 6,
-    image: "/image/scenario/box/clues/box-6.png",
+    image: "/image/scenario/box/clues/box-6.webp",
     title: "추선왕조실록",
     x: 43,
     y: 17,
@@ -72,7 +72,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 7,
-    image: "/image/scenario/box/clues/box-7.png",
+    image: "/image/scenario/box/clues/box-7.webp",
     title: "야간 순라군의 증언",
     x: 46.54,
     y: 88.946,
@@ -83,7 +83,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 8,
-    image: "/image/scenario/box/clues/box-8.png",
+    image: "/image/scenario/box/clues/box-8.webp",
     title: "잡역부의 증언",
     x: 63.672,
     y: 32.955,
@@ -94,7 +94,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 9,
-    image: "/image/scenario/box/clues/box-9.png",
+    image: "/image/scenario/box/clues/box-9.webp",
     title: "추격전 목격자의 증언",
     x: 22.377,
     y: 63.946,
@@ -105,7 +105,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 10,
-    image: "/image/scenario/box/clues/box-10.png",
+    image: "/image/scenario/box/clues/box-10.webp",
     title: "장터 여인",
     x: 51,
     y: 23,
@@ -116,7 +116,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 11,
-    image: "/image/scenario/box/clues/box-11.png",
+    image: "/image/scenario/box/clues/box-11.webp",
     title: "세손의 증언",
     x: 83.929,
     y: 19.938,
@@ -127,7 +127,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 12,
-    image: "/image/scenario/box/clues/box-12.png",
+    image: "/image/scenario/box/clues/box-12.webp",
     title: "흰 종이",
     x: 83.371,
     y: 56.405,
@@ -137,7 +137,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 13,
-    image: "/image/scenario/box/clues/box-13.png",
+    image: "/image/scenario/box/clues/box-13.webp",
     title: "약재",
     x: 15.29,
     y: 25.826,
@@ -148,7 +148,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 14,
-    image: "/image/scenario/box/clues/box-14.png",
+    image: "/image/scenario/box/clues/box-14.webp",
     title: "종이",
     x: 24.275,
     y: 31.095,
@@ -159,7 +159,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 15,
-    image: "/image/scenario/box/clues/box-15.png",
+    image: "/image/scenario/box/clues/box-15.webp",
     title: "마른 잎",
     x: 6.083,
     y: 55.269,
@@ -170,7 +170,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 16,
-    image: "/image/scenario/box/clues/box-16.png",
+    image: "/image/scenario/box/clues/box-16.webp",
     title: "뒤주",
     x: 49.944,
     y: 62.81,
@@ -181,7 +181,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 17,
-    image: "/image/scenario/box/clues/box-17.png",
+    image: "/image/scenario/box/clues/box-17.webp",
     title: "푸른 가루 봉지",
     x: 65.513,
     y: 46.281,
@@ -192,7 +192,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 18,
-    image: "/image/scenario/box/clues/box-18.png",
+    image: "/image/scenario/box/clues/box-18.webp",
     title: "백색 단지",
     x: 16.127,
     y: 59.298,
@@ -203,7 +203,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 19,
-    image: "/image/scenario/box/clues/box-19.png",
+    image: "/image/scenario/box/clues/box-19.webp",
     title: "마패",
     x: 17,
     y: 50,
@@ -214,7 +214,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 20,
-    image: "/image/scenario/box/clues/box-20.png",
+    image: "/image/scenario/box/clues/box-20.webp",
     title: "마아동 경로 지도",
     x: 88.058,
     y: 26.55,
@@ -225,7 +225,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 21,
-    image: "/image/scenario/box/clues/box-21.png",
+    image: "/image/scenario/box/clues/box-21.webp",
     title: "버려진 보따리",
     x: 67.02,
     y: 69.731,
@@ -236,7 +236,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 22,
-    image: "/image/scenario/box/clues/box-22.png",
+    image: "/image/scenario/box/clues/box-22.webp",
     title: "세자시강원 교재",
     x: 83.092,
     y: 11.364,
@@ -247,7 +247,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 23,
-    image: "/image/scenario/box/clues/box-23.png",
+    image: "/image/scenario/box/clues/box-23.webp",
     title: "세자시강원 교재",
     x: 69.587,
     y: 20.971,
@@ -258,7 +258,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 24,
-    image: "/image/scenario/box/clues/box-24.png",
+    image: "/image/scenario/box/clues/box-24.webp",
     title: "은자 더미",
     x: 20.39,
     y: 32.748,
@@ -268,7 +268,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 25,
-    image: "/image/scenario/box/clues/box-25.png",
+    image: "/image/scenario/box/clues/box-25.webp",
     title: "탕약",
     x: 32,
     y: 26.136,
@@ -279,7 +279,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 26,
-    image: "/image/scenario/box/clues/box-26.png",
+    image: "/image/scenario/box/clues/box-26.webp",
     title: "일기장",
     x: 80.078,
     y: 19.318,
@@ -290,7 +290,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 27,
-    image: "/image/scenario/box/clues/box-27.png",
+    image: "/image/scenario/box/clues/box-27.webp",
     title: "오색 주머니",
     x: 90.179,
     y: 21.281,
@@ -301,7 +301,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 28,
-    image: "/image/scenario/box/clues/box-28.png",
+    image: "/image/scenario/box/clues/box-28.webp",
     title: "검은 천",
     x: 88.281,
     y: 29.855,
@@ -312,7 +312,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 29,
-    image: "/image/scenario/box/clues/box-29.png",
+    image: "/image/scenario/box/clues/box-29.webp",
     title: "다리",
     x: 84.562,
     y: 69.938,
@@ -323,7 +323,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 30,
-    image: "/image/scenario/box/clues/box-30.png",
+    image: "/image/scenario/box/clues/box-30.webp",
     title: "얼굴",
     x: 84.096,
     y: 65.289,
@@ -334,7 +334,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 31,
-    image: "/image/scenario/box/clues/box-31.png",
+    image: "/image/scenario/box/clues/box-31.webp",
     title: "짧은 메모",
     x: 71.15,
     y: 60.434,
@@ -344,7 +344,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 32,
-    image: "/image/scenario/box/clues/box-32.png",
+    image: "/image/scenario/box/clues/box-32.webp",
     title: "장부",
     x: 71.652,
     y: 65.599,
@@ -355,7 +355,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 33,
-    image: "/image/scenario/box/clues/box-33.png",
+    image: "/image/scenario/box/clues/box-33.webp",
     title: "바지",
     x: 27.232,
     y: 74.277,
@@ -365,7 +365,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 34,
-    image: "/image/scenario/box/clues/box-34.png",
+    image: "/image/scenario/box/clues/box-34.webp",
     title: "목",
     x: 28,
     y: 28,
@@ -380,7 +380,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 35,
-    image: "/image/scenario/box/clues/box-35.png",
+    image: "/image/scenario/box/clues/box-35.webp",
     title: "뒷목",
     x: 28,
     y: 30,
@@ -390,7 +390,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 36,
-    image: "/image/scenario/box/clues/box-36.png",
+    image: "/image/scenario/box/clues/box-36.webp",
     title: "약 도감",
     x: 12.585,
     y: 14.256,
@@ -400,7 +400,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 37,
-    image: "/image/scenario/box/clues/box-37.png",
+    image: "/image/scenario/box/clues/box-37.webp",
     title: "관상감 기록지",
     x: 78.272,
     y: 87.19,
@@ -411,7 +411,7 @@ export const boxClues: ClueType[] = [
   },
   {
     id: 38,
-    image: "/image/scenario/box/clues/box-38.png",
+    image: "/image/scenario/box/clues/box-38.webp",
     title: "코",
     x: 28,
     y: 32,

@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const hotelSuspects: SuspectType[] = [
   {
     name: "임원생",
-    image: "/image/scenario/hotel/profile/im_ws.png",
+    image: "/image/scenario/hotel/profile/im_ws.webp",
     age: 26,
     gender: "male",
     job: "대학원생 2년차",
@@ -16,7 +16,7 @@ export const hotelSuspects: SuspectType[] = [
   },
   {
     name: "양연구",
-    image: "/image/scenario/hotel/profile/yang_yg.png",
+    image: "/image/scenario/hotel/profile/yang_yg.webp",
     age: 30,
     gender: "female",
     job: "대학원생 7년차",
@@ -30,7 +30,7 @@ export const hotelSuspects: SuspectType[] = [
 
   {
     name: "민청소",
-    image: "/image/scenario/hotel/profile/min_cs.png",
+    image: "/image/scenario/hotel/profile/min_cs.webp",
     age: 30,
     gender: "female",
     job: "호텔 룸메이드",
@@ -43,7 +43,7 @@ export const hotelSuspects: SuspectType[] = [
   },
   {
     name: "문실장",
-    image: "/image/scenario/hotel/profile/mun_sj.png",
+    image: "/image/scenario/hotel/profile/mun_sj.webp",
     age: 42,
     gender: "female",
     job: "호텔 관리실장",
@@ -58,7 +58,7 @@ export const hotelSuspects: SuspectType[] = [
 
 export const hotelVictim: VictimType = {
   name: "유교수",
-  image: "/image/scenario/hotel/profile/yu_gs.png",
+  image: "/image/scenario/hotel/profile/yu_gs.webp",
   age: 58,
   gender: "male",
   job: "일류대학교 제약학과 교수",

@@ -6,7 +6,7 @@ export const jahayeonAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "jahayeon",
   reveal: createScenarioReveal({
     culprit: "조노원",
-    imageSrc: "/image/scenario/jahayeon/jahayeon-reveal.png",
+    imageSrc: "/image/scenario/jahayeon/jahayeon-reveal.webp",
     methodText: "피해자를 술에 취하게 한 후 자하연으로 끌고가서 익사시켰다.",
     motiveText: "군대 가있는 동안 서여친을 뺏겼다는 생각에 대한 복수심",
     targetText: "김하연을 살해한 범인이",

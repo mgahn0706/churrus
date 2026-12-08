@@ -6,7 +6,7 @@ export const mountainAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "mountain",
   reveal: createScenarioReveal({
     culprit: "최령신",
-    imageSrc: "/image/scenario/mountain/mountain-reveal.png",
+    imageSrc: "/image/scenario/mountain/mountain-reveal.webp",
     methodText:
       "바뀐 표지판을 모른 채 절벽 쪽으로 향했다가, 실랑이 끝에 우발적으로 피해자를 밀어 추락시켰다.",
     motiveText:

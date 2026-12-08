@@ -158,7 +158,7 @@ export default function InGameLayout({ scenario }: InGameLayoutProps) {
   const openedClue: ClueType | null =
     scenario.clues.find((clue) => clue.id === openedClueId) ?? null;
   const mapImageSrc = currentPlace
-    ? `/image/scenario/${scenario.id}/map/${scenario.id}-${currentPlace}.png`
+    ? `/image/scenario/${scenario.id}/map/${scenario.id}-${currentPlace}.webp`
     : scenario.backgroundImage;
 
   const markClueAsChecked = (clueId: number) => {

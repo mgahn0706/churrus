@@ -5,7 +5,7 @@ export const ghostAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "ghost",
   reveal: createScenarioReveal({
     culprit: "기귀신",
-    imageSrc: "/image/scenario/ghost/ghost-reveal.png",
+    imageSrc: "/image/scenario/ghost/ghost-reveal.webp",
     methodText:
       "플래시라이트로 피해자를 우물 밖으로 유인한 뒤, 현장에 있던 금줄로 목을 졸라 살해했다.",
     motiveText:

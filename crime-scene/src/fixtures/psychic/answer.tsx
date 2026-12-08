@@ -6,7 +6,7 @@ export const psychicAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "psychic",
   reveal: createScenarioReveal({
     culprit: "실험체 A",
-    imageSrc: "/image/scenario/psychic/psychic-reveal.png",
+    imageSrc: "/image/scenario/psychic/psychic-reveal.webp",
     methodText: "차에 초능력 알약을 타서 소장을 독살.",
     motiveText:
       "자금이 충분함에도 금전적 보상을 지급하지 않았고 소장이 의도적으로 짜장면만 먹인 것에 대한 배신감",

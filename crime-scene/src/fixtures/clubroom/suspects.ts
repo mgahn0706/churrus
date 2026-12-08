@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const clubroomSuspects: SuspectType[] = [
   {
     name: "구애인",
-    image: "/image/scenario/clubroom/profile/ai_gu.png",
+    image: "/image/scenario/clubroom/profile/ai_gu.webp",
     age: 23,
     gender: "female",
     job: "피해자의 애인",
@@ -16,7 +16,7 @@ export const clubroomSuspects: SuspectType[] = [
   },
   {
     name: "안총무",
-    image: "/image/scenario/clubroom/profile/cm_an.png",
+    image: "/image/scenario/clubroom/profile/cm_an.webp",
     age: 22,
     gender: "male",
     job: "추러스 총무",
@@ -29,7 +29,7 @@ export const clubroomSuspects: SuspectType[] = [
   },
   {
     name: "오지인",
-    image: "/image/scenario/clubroom/profile/ji_oh.png",
+    image: "/image/scenario/clubroom/profile/ji_oh.webp",
     age: 24,
     gender: "female",
     job: "피해자의 친한 선배",
@@ -42,7 +42,7 @@ export const clubroomSuspects: SuspectType[] = [
   },
   {
     name: "장절친",
-    image: "/image/scenario/clubroom/profile/jc_jang.png",
+    image: "/image/scenario/clubroom/profile/jc_jang.webp",
     age: 23,
     gender: "male",
     job: "피해자의 절친",
@@ -57,7 +57,7 @@ export const clubroomSuspects: SuspectType[] = [
 
 export const clubroomVictim: VictimType = {
   name: "나회장",
-  image: "/image/scenario/clubroom/profile/hj_na.png",
+  image: "/image/scenario/clubroom/profile/hj_na.webp",
   age: 23,
   gender: "male",
   job: "추러스 회장",

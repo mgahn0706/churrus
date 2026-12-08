@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const boxSuspects: SuspectType[] = [
   {
     name: "배홍동",
-    image: "/image/scenario/box/profile/bae_hd.png",
+    image: "/image/scenario/box/profile/bae_hd.webp",
     age: 25,
     gender: "male",
     job: "배동",
@@ -16,7 +16,7 @@ export const boxSuspects: SuspectType[] = [
   },
   {
     name: "군의관",
-    image: "/image/scenario/box/profile/gun_ug.png",
+    image: "/image/scenario/box/profile/gun_ug.webp",
     age: 65,
     gender: "male",
     job: "의관",
@@ -29,7 +29,7 @@ export const boxSuspects: SuspectType[] = [
   },
   {
     name: "문직",
-    image: "/image/scenario/box/profile/mun_j.png",
+    image: "/image/scenario/box/profile/mun_j.webp",
     age: 28,
     gender: "male",
     job: "문지기",
@@ -43,7 +43,7 @@ export const boxSuspects: SuspectType[] = [
 
   {
     name: "제미인",
-    image: "/image/scenario/box/profile/je_mi.png",
+    image: "/image/scenario/box/profile/je_mi.webp",
     age: 30,
     gender: "female",
     job: "지밀나인",
@@ -58,7 +58,7 @@ export const boxSuspects: SuspectType[] = [
 
 export const boxVictim: VictimType = {
   name: "추도세자",
-  image: "/image/scenario/box/profile/chu_dsj.png",
+  image: "/image/scenario/box/profile/chu_dsj.webp",
   age: 28,
   gender: "male",
   job: "조선의 왕세자",

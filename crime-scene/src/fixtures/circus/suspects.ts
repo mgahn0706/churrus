@@ -3,7 +3,7 @@ import type { SuspectType, VictimType } from "@/types";
 export const circusSuspects: SuspectType[] = [
   {
     name: "로디",
-    image: "/image/scenario/circus/profile/rody.png",
+    image: "/image/scenario/circus/profile/rody.webp",
     age: "???",
     gender: "male",
     job: "연구소장",
@@ -14,7 +14,7 @@ export const circusSuspects: SuspectType[] = [
   },
   {
     name: "트릭시",
-    image: "/image/scenario/circus/profile/trixie.png",
+    image: "/image/scenario/circus/profile/trixie.webp",
     age: "???",
     gender: "female",
     job: "관객",
@@ -25,7 +25,7 @@ export const circusSuspects: SuspectType[] = [
   },
   {
     name: "레이놀드",
-    image: "/image/scenario/circus/profile/reynold.png",
+    image: "/image/scenario/circus/profile/reynold.webp",
     age: "???",
     gender: "male",
     job: "사육사",
@@ -36,7 +36,7 @@ export const circusSuspects: SuspectType[] = [
   },
   {
     name: "빅 보스",
-    image: "/image/scenario/circus/profile/big_boss.png",
+    image: "/image/scenario/circus/profile/big_boss.webp",
     age: "???",
     gender: "male",
     job: "투자자",
@@ -49,7 +49,7 @@ export const circusSuspects: SuspectType[] = [
 
 export const circusVictim: VictimType = {
   name: "프레디",
-  image: "/image/scenario/circus/profile/freddy.png",
+  image: "/image/scenario/circus/profile/freddy.webp",
   age: "???",
   gender: "male",
   job: "서커스 단장",

@@ -2,7 +2,7 @@ import { ClueType } from "@/types";
 import { createAdditionalQuestions } from "../utils";
 
 const getClubroomClueImage = (id: number) =>
-  `/image/scenario/clubroom/clues/clubroom-${id}.png`;
+  `/image/scenario/clubroom/clues/clubroom-${id}.webp`;
 
 export const clubroomAdditionalQuestions = createAdditionalQuestions([]);
 

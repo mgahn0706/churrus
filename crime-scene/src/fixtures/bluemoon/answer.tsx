@@ -6,7 +6,7 @@ export const bluemoonAnswerConfig: ScenarioAnswerConfig = {
   reveal: (submittedAnswer) => ({
     accusedText: submittedAnswer.accusedSuspect || "답변 없음",
     culpritText: "김선민",
-    imageSrc: "/image/scenario/bluemoon/bluemoon-reveal.png",
+    imageSrc: "/image/scenario/bluemoon/bluemoon-reveal.webp",
     methodText:
       "몰래 담을 넘어 김관우 집에 침입하였고, 구속구로 속박한 뒤 시장에서 사온 칼로 심장을 찔러 죽였다.",
     motiveText:

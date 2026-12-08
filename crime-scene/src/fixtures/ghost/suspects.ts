@@ -3,7 +3,7 @@ import { SuspectType, VictimType } from "@/types";
 export const ghostSuspect: SuspectType[] = [
   {
     name: "선우무당",
-    image: "/image/scenario/ghost/profile/sunwoo_md.png",
+    image: "/image/scenario/ghost/profile/sunwoo_md.webp",
     age: 38,
     gender: "female",
     job: "무당",
@@ -16,7 +16,7 @@ export const ghostSuspect: SuspectType[] = [
   },
   {
     name: "기귀신",
-    image: "/image/scenario/ghost/profile/ki_gs.png",
+    image: "/image/scenario/ghost/profile/ki_gs.webp",
     age: 25,
     gender: "male",
     job: "귀신의 집 알바 · 총각귀신",
@@ -29,7 +29,7 @@ export const ghostSuspect: SuspectType[] = [
   },
   {
     name: "마스크",
-    image: "/image/scenario/ghost/profile/ma_sk.png",
+    image: "/image/scenario/ghost/profile/ma_sk.webp",
     age: 23,
     gender: "female",
     job: "마스크를 쓴 행인",
@@ -41,7 +41,7 @@ export const ghostSuspect: SuspectType[] = [
   },
   {
     name: "손거울",
-    image: "/image/scenario/ghost/profile/son_gw.png",
+    image: "/image/scenario/ghost/profile/son_gw.webp",
     age: 27,
     gender: "female",
     job: "귀신의 집 알바 · 거울귀신",
@@ -56,7 +56,7 @@ export const ghostSuspect: SuspectType[] = [
 
 export const ghostVictim: VictimType = {
   name: "우물안",
-  image: "/image/scenario/ghost/profile/woo_ma.png",
+  image: "/image/scenario/ghost/profile/woo_ma.webp",
   age: 24,
   gender: "female",
   job: "귀신의 집 알바 · 처녀귀신",

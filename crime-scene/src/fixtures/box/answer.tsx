@@ -5,7 +5,7 @@ export const boxAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "box",
   reveal: createScenarioReveal({
     culprit: "배홍동",
-    imageSrc: "/image/scenario/box/box-reveal.png",
+    imageSrc: "/image/scenario/box/box-reveal.webp",
     methodText: "뒤주에서 나온 추도세자를 자신의 허리끈으로 목졸라 교살.",
     motiveText:
       "오래된 서당폭력으로 쌓인 원한이 추도세자를 구해준 후 세자가 자신을 무시하고 도망가려하자 우발적 살인.",

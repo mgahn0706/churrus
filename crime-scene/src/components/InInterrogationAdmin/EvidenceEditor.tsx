@@ -23,7 +23,7 @@ export default function EvidenceEditor({
       <TextField size="small" label="단서 내용" value={value.description} onChange={(event) => edit({ description: event.target.value })} multiline minRows={2} sx={{ gridColumn: "1 / -1" }} />
       {image && (
         <>
-          <TextField size="small" label="사진 경로" placeholder="/image/scenario/psychic/clue/파일.png" value={value.image ?? ""} onChange={(event) => edit({ image: event.target.value || undefined })} sx={{ gridColumn: "1 / -1" }} />
+          <TextField size="small" label="사진 경로" placeholder="/image/scenario/psychic/clue/파일.webp" value={value.image ?? ""} onChange={(event) => edit({ image: event.target.value || undefined })} sx={{ gridColumn: "1 / -1" }} />
           {value.image && <Box component="img" src={value.image} alt={value.title} sx={{ gridColumn: "1 / -1", maxWidth: "100%", maxHeight: 180, objectFit: "contain", justifySelf: "start", bgcolor: "#090e0c" }} />}
         </>
       )}

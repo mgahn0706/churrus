@@ -358,7 +358,7 @@ export default function CircusClueAdmin({
               sx={{ position: "relative", aspectRatio: "16 / 9", width: "100%", bgcolor: "#211715", overflow: "hidden", cursor: "crosshair" }}
             >
               <Image
-                src={`/image/scenario/circus/map/circus-${tab}.png`}
+                src={`/image/scenario/circus/map/circus-${tab}.webp`}
                 alt={`서커스 ${tab === "auditorium" ? "공연장" : tab === "indoor" ? "실내" : "실외"} 지도`}
                 fill
                 sizes="(max-width: 1200px) 100vw, 1100px"

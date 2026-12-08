@@ -5,7 +5,7 @@ export const serialAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "serial",
   reveal: createScenarioReveal({
     culprit: "황새내",
-    imageSrc: "/image/scenario/serial/serial-reveal.png",
+    imageSrc: "/image/scenario/serial/serial-reveal.webp",
     methodText:
       "여여친을 옥상으로 불러 벽돌로 살해 후 로프로 알리바이 트릭 설치, 이후 남남친을 화분으로 살해 후 추락사로 위장",
     motiveText:

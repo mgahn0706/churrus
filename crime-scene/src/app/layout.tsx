@@ -41,7 +41,7 @@ export const metadata: Metadata = {
       "단서를 조사하고 용의자를 심문하며 함께 범인을 찾아가는 온라인 협동 추리게임입니다.",
     images: [
       {
-        url: "/image/scenario/startup/startup-main.png",
+        url: "/image/scenario/startup/startup-main.webp",
         width: 1536,
         height: 1024,
         alt: "추러스 협동 크라임씬",
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: "협동 크라임씬 | 추러스",
     description:
       "단서를 조사하고 용의자를 심문하며 함께 범인을 찾아가는 온라인 협동 추리게임입니다.",
-    images: ["/image/scenario/startup/startup-main.png"],
+    images: ["/image/scenario/startup/startup-main.webp"],
   },
   verification: process.env.GOOGLE_SITE_VERIFICATION
     ? { google: process.env.GOOGLE_SITE_VERIFICATION }

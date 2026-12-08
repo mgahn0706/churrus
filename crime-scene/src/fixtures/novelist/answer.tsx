@@ -7,7 +7,7 @@ export const novelistAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "novelist",
   reveal: createScenarioReveal({
     culprit,
-    imageSrc: "/image/scenario/novelist/novelist-reveal.png",
+    imageSrc: "/image/scenario/novelist/novelist-reveal.webp",
     methodText: "식당에서 가져온 식칼로 피해자의 오른쪽 가슴을 찔러 살해.",
     motiveText:
       "실화 기반 추리 소설에 집착하던 이환이 범인의 형 사고에 개입했을 수 있다는 확신에서 비롯된 복수",

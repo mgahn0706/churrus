@@ -6,7 +6,7 @@ export const subwayAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "subway",
   reveal: createScenarioReveal({
     culprit: "홍셰프",
-    imageSrc: "/image/scenario/subway/subway-reveal.png",
+    imageSrc: "/image/scenario/subway/subway-reveal.webp",
     methodText:
       "복어에서 추출한 테트로도톡신을 커피에 넣은 후 피해자에게 건네서 살해했다.",
     motiveText:

@@ -5,7 +5,7 @@ export const circusAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "circus",
   reveal: createScenarioReveal({
     culprit: "빅 보스",
-    imageSrc: "/image/scenario/circus/circus-reveal.png",
+    imageSrc: "/image/scenario/circus/circus-reveal.webp",
     methodText:
       "마취총으로 단장을 기절시킨 뒤 인간 처형식에 사용될 인간과 바꿔치기하여 불태워 살해했다.",
     motiveText:

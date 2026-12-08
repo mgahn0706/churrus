@@ -1,11 +1,11 @@
 import { SuspectType, VictimType } from "@/types";
 
-const placeholderImage = "/image/scenario/bluemoon/bluemoon-main.png";
+const placeholderImage = "/image/scenario/bluemoon/bluemoon-main.webp";
 
 export const bluemoonSuspects: SuspectType[] = [
   {
     name: "김선민",
-    image: "/image/scenario/bluemoon/profile/sm_kim.png",
+    image: "/image/scenario/bluemoon/profile/sm_kim.webp",
     age: 36,
     gender: "male",
     job: "향리",
@@ -17,7 +17,7 @@ export const bluemoonSuspects: SuspectType[] = [
   },
   {
     name: "가영",
-    image: "/image/scenario/bluemoon/profile/gayeong.png",
+    image: "/image/scenario/bluemoon/profile/gayeong.webp",
     age: 20,
     gender: "female",
     job: "기생",
@@ -29,7 +29,7 @@ export const bluemoonSuspects: SuspectType[] = [
   },
   {
     name: "임연화",
-    image: "/image/scenario/bluemoon/profile/yh_im.png",
+    image: "/image/scenario/bluemoon/profile/yh_im.webp",
     age: 44,
     gender: "female",
     job: "부인",
@@ -41,7 +41,7 @@ export const bluemoonSuspects: SuspectType[] = [
   },
   {
     name: "량타오췬",
-    image: "/image/scenario/bluemoon/profile/tc_liang.png",
+    image: "/image/scenario/bluemoon/profile/tc_liang.webp",
     age: 31,
     gender: "male",
     job: "청나라 사신",
@@ -53,7 +53,7 @@ export const bluemoonSuspects: SuspectType[] = [
   },
   {
     name: "허순",
-    image: "/image/scenario/bluemoon/profile/s_heo.png",
+    image: "/image/scenario/bluemoon/profile/s_heo.webp",
     age: 22,
     gender: "female",
     job: "약방 주인",
@@ -65,7 +65,7 @@ export const bluemoonSuspects: SuspectType[] = [
   },
   {
     name: "연부농",
-    image: "/image/scenario/bluemoon/profile/bn_yeon.png",
+    image: "/image/scenario/bluemoon/profile/bn_yeon.webp",
     age: 29,
     gender: "male",
     job: "부유 농민",
@@ -79,7 +79,7 @@ export const bluemoonSuspects: SuspectType[] = [
 
 export const bluemoonVictim: VictimType = {
   name: "김관우",
-  image: "/image/scenario/bluemoon/profile/kw_kim.png",
+  image: "/image/scenario/bluemoon/profile/kw_kim.webp",
   age: 31,
   gender: "male",
   job: "탐관오리",

@@ -18,7 +18,7 @@ function buildCertificationCard(
     title: scenario.title,
     description: scenario.description ?? "",
     image: scenario.backgroundImage,
-    posterImage: `/image/certiciation-card/${scenarioId}.png`,
+    posterImage: `/image/certiciation-card/${scenarioId}.webp`,
     date: scenario.histories?.[scenario.histories.length - 1] ?? "",
     isSuccess,
     color: scenario.color,

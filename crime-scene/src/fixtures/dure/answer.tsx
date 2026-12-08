@@ -6,7 +6,7 @@ export const dureAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "dure",
   reveal: createScenarioReveal({
     culprit: "백장훈",
-    imageSrc: "/image/scenario/dure/dure-reveal.png",
+    imageSrc: "/image/scenario/dure/dure-reveal.webp",
     methodText: "망치로 머리를 가격하여 살해한 후, 감전 사고사로 위장",
     motiveText: "1년 전 강제호 살인사건의 진범이 자신임을 숨기기 위해",
     targetText: "이예진을 살해한 범인이",

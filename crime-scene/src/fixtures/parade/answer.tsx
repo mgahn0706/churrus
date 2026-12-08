@@ -5,7 +5,7 @@ export const paradeAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "parade",
   reveal: createScenarioReveal({
     culprit: "한캔들",
-    imageSrc: "/image/scenario/parade/parade-reveal.png",
+    imageSrc: "/image/scenario/parade/parade-reveal.webp",
     methodText:
       "전기충격기로 피해자를 제압한 뒤 가위로 찔러 살해하고, 피해자의 인형탈을 대신 써 사망 시각을 위장",
     motiveText:

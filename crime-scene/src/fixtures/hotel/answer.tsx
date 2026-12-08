@@ -110,7 +110,7 @@ export const hotelAnswerConfig: ScenarioAnswerConfig = {
   scenarioKey: "hotel",
   reveal: createScenarioReveal({
     culprit: HOTEL_CULPRIT,
-    imageSrc: "/image/scenario/hotel/hotel-reveal.png",
+    imageSrc: "/image/scenario/hotel/hotel-reveal.webp",
     methodText: HOTEL_METHOD,
     motiveText: HOTEL_MOTIVE,
     targetText: "유교수를 살해한 범인이",

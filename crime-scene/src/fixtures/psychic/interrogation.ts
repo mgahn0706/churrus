@@ -287,7 +287,7 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "그냥, 돈 때문이지 뭐.",
                   speaker: "실험체 A",
-                  portrait: "/image/scenario/psychic/profile/exp_a.png",
+                  portrait: "/image/scenario/psychic/profile/exp_a.webp",
                 },
               ],
             },
@@ -304,7 +304,7 @@ export const psychicInterrogationContent: Pick<
             {
               text: "아, 신입인가. 무슨 능력인지 궁금하네. 환영해.",
               speaker: "실험체 B",
-              portrait: "/image/scenario/psychic/profile/exp_b.png",
+              portrait: "/image/scenario/psychic/profile/exp_b.webp",
             },
           ],
           conversationChoices: [
@@ -315,12 +315,12 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "음, 너도 당했구나.",
                   speaker: "실험체 B",
-                  portrait: "/image/scenario/psychic/profile/exp_b.png",
+                  portrait: "/image/scenario/psychic/profile/exp_b.webp",
                 },
                 {
                   text: "사실 우리 연구소는 수당 지급을 잘 안해줘. 나도 몇 달은 밀렸는걸.",
                   speaker: "실험체 B",
-                  portrait: "/image/scenario/psychic/profile/exp_b.png",
+                  portrait: "/image/scenario/psychic/profile/exp_b.webp",
                 },
               ],
             },
@@ -331,12 +331,12 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "12시에 먹어. 저녁은 7시 쯤이고.",
                   speaker: "실험체 B",
-                  portrait: "/image/scenario/psychic/profile/exp_b.png",
+                  portrait: "/image/scenario/psychic/profile/exp_b.webp",
                 },
                 {
                   text: "어차피 메뉴는 짜장면일텐데...하하.",
                   speaker: "실험체 B",
-                  portrait: "/image/scenario/psychic/profile/exp_b.png",
+                  portrait: "/image/scenario/psychic/profile/exp_b.webp",
                 },
               ],
             },
@@ -353,7 +353,7 @@ export const psychicInterrogationContent: Pick<
             {
               text: "아, 네... 안녕하세요. 새로 들어오신 분이군요.",
               speaker: "실험체 C",
-              portrait: "/image/scenario/psychic/profile/exp_c.png",
+              portrait: "/image/scenario/psychic/profile/exp_c.webp",
             },
           ],
           conversationChoices: [
@@ -394,12 +394,12 @@ export const psychicInterrogationContent: Pick<
             {
               text: "응, 반갑네. 오늘 하루도 힘차게 시작해볼까. D.",
               speaker: "김짜장",
-              portrait: "/image/scenario/psychic/profile/kim_jj.png",
+              portrait: "/image/scenario/psychic/profile/kim_jj.webp",
             },
             {
               text: "새들은 지저귀고, 꽃들은 피어나고...",
               speaker: "김짜장",
-              portrait: "/image/scenario/psychic/profile/kim_jj.png",
+              portrait: "/image/scenario/psychic/profile/kim_jj.webp",
             },
           ],
           conversationChoices: [
@@ -410,17 +410,17 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "원리는 극비야. 너라도 알려줄 수 없지. 우리 연구소의 존재 의의이자 이게 유출되면 아무것도 안남아.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
                 {
                   text: "그냥 알약이 너의 잠재력을 일꺠워준다 정도만 얘기해줄 수 있겠군.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
                 {
                   text: "하지만 조심해, 넌 이미 초능력이 발현되었으니까, 한 번 더 먹게되면 피가 선홍색으로 변하며 사망할거니까.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
               ],
             },
@@ -431,12 +431,12 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "아, 마스터키인데.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
                 {
                   text: "왜 이런걸 주목하지? 넌 쓸 일 없어.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
               ],
             },
@@ -447,12 +447,12 @@ export const psychicInterrogationContent: Pick<
                 {
                   text: "음, 아마 교수직을 물러나고 시작했으니 한 5년 되었으려나.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
                 {
                   text: "딸아이가 대학생 되었을 때 쯤 시작했으니. 얼추 맞겠군.",
                   speaker: "김짜장",
-                  portrait: "/image/scenario/psychic/profile/kim_jj.png",
+                  portrait: "/image/scenario/psychic/profile/kim_jj.webp",
                 },
               ],
             },
@@ -713,7 +713,7 @@ export const psychicInterrogationContent: Pick<
             {
               text: "밥이랄게 짜장면 밖에 없잖아.",
               speaker: "실험체 A",
-              portrait: "/image/scenario/psychic/profile/exp_a.png",
+              portrait: "/image/scenario/psychic/profile/exp_a.webp",
             },
           ],
           conversationChoices: [
@@ -829,7 +829,7 @@ export const psychicInterrogationContent: Pick<
             {
               text: "아까부터 왜 내 방에 들락날락하는 것 같지?",
               speaker: "김짜장",
-              portrait: "/image/scenario/psychic/profile/kim_jj.png",
+              portrait: "/image/scenario/psychic/profile/kim_jj.webp",
             },
             {
               speaker: "나",
