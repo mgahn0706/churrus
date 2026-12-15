@@ -89,7 +89,7 @@ const INITIAL_CONNECTION_DATE = (() => {
 
   return {
     year,
-    week: Math.min(latestConnections.length, WEEKS_PER_YEAR) || 1,
+    week: latestConnections[latestConnections.length - 1]?.week ?? 1,
   };
 })();
 
@@ -102,11 +102,14 @@ const getCurrentConnectionDate = (today: dayjs.Dayjs) => {
     return INITIAL_CONNECTION_DATE;
   }
 
-  const maxWeek = Math.min(currentYearConnections.length, WEEKS_PER_YEAR) || 1;
+  const calendarWeek = getCalendarYearWeek(today);
+  const availableConnections = currentYearConnections.filter(
+    ({ week }) => week <= calendarWeek
+  );
 
   return {
     year: today.year(),
-    week: Math.min(getCalendarYearWeek(today), maxWeek),
+    week: availableConnections[availableConnections.length - 1]?.week ?? 1,
   };
 };
 
@@ -134,17 +137,18 @@ export default function Connections() {
     setLives(4);
   };
 
-  const selectedConnection =
-    KOREAN_CONNECTIONS[connectionDate.year][
-      Math.min(
-        connectionDate.week - 1,
-        KOREAN_CONNECTIONS[connectionDate.year]?.length - 1
-      )
-    ];
+  const currentYearConnections = KOREAN_CONNECTIONS[connectionDate.year];
+  const selectedWeekIndex = currentYearConnections.findIndex(
+    ({ week }) => week === connectionDate.week
+  );
+  const selectedConnection = currentYearConnections[selectedWeekIndex];
+  const previousConnection = currentYearConnections[selectedWeekIndex - 1];
+  const nextConnection = currentYearConnections[selectedWeekIndex + 1];
 
   useEffect(() => {
     setSolvedGroups([]);
     setLives(4);
+    if (!selectedConnection) return;
     const panels = selectedConnection.quiz.flatMap((quiz) => quiz.words);
     setPanels(shuffle(panels));
   }, [selectedConnection]);
@@ -154,27 +158,24 @@ export default function Connections() {
   }
 
   const connectionAnswers = selectedConnection.quiz.map((quiz) => quiz.words);
-  const currentYearConnections = KOREAN_CONNECTIONS[connectionDate.year] ?? [];
   const currentYearIndex = CONNECTION_YEARS.indexOf(connectionDate.year);
   const previousYear = CONNECTION_YEARS[currentYearIndex - 1];
   const nextYear = CONNECTION_YEARS[currentYearIndex + 1];
   const latestYear = CONNECTION_YEARS[CONNECTION_YEARS.length - 1];
-  const latestYearConnections = KOREAN_CONNECTIONS[latestYear] ?? [];
+  const previousYearConnections = KOREAN_CONNECTIONS[previousYear] ?? [];
   const currentCalendarWeek = getCalendarYearWeek(today);
+  const visibleWeekLimit =
+    today.year() === connectionDate.year
+      ? Math.max(currentCalendarWeek, connectionDate.week)
+      : WEEKS_PER_YEAR;
   const isCurrentWeek =
     connectionDate.year === today.year() &&
     connectionDate.week === currentCalendarWeek;
-  const lastVisibleWeek =
-    Math.min(currentYearConnections.length, WEEKS_PER_YEAR) || 1;
-  const latestVisibleWeek =
-    Math.min(latestYearConnections.length, WEEKS_PER_YEAR) || 1;
-  const isLastConnection =
-    connectionDate.year === latestYear &&
-    selectedConnection.week === latestVisibleWeek;
-  const visibleWeekCount =
-    today.year() === connectionDate.year
-      ? Math.max(currentCalendarWeek, connectionDate.week)
-      : Math.min(currentYearConnections.length, WEEKS_PER_YEAR);
+  const canGoNext =
+    !isCurrentWeek &&
+    (nextConnection
+      ? nextConnection.week <= visibleWeekLimit
+      : connectionDate.year !== latestYear);
 
   const ConnectionStepper = () => {
     return (
@@ -188,21 +189,21 @@ export default function Connections() {
       >
         <IconButton
           disabled={
-            selectedConnection.week === 1 &&
+            !previousConnection &&
             connectionDate.year === CONNECTION_YEARS[0]
           }
           color="primary"
           onClick={() => {
             setConnectionDate(
-              selectedConnection.week === 1
+              !previousConnection
                 ? {
                     year: previousYear ?? connectionDate.year,
-                    week: KOREAN_CONNECTIONS[previousYear ?? connectionDate.year]
-                      ?.length ?? 1,
+                    week: previousYearConnections[previousYearConnections.length - 1]
+                      ?.week ?? 1,
                   }
                 : {
                     year: connectionDate.year,
-                    week: connectionDate.week - 1,
+                    week: previousConnection.week,
                   }
             );
             resetConnection();
@@ -266,8 +267,8 @@ export default function Connections() {
                   resetConnection();
                 }}
               >
-                {KOREAN_CONNECTIONS[connectionDate.year]
-                  .slice(0, visibleWeekCount)
+                {currentYearConnections
+                  .filter(({ week }) => week <= visibleWeekLimit)
                   .map((week) => (
                     <MenuItem key={week.week} value={week.week}>
                       Week {week.week}
@@ -280,24 +281,23 @@ export default function Connections() {
         <IconButton
           color="primary"
           onClick={() => {
-            if (isLastConnection || isCurrentWeek) {
+            if (!canGoNext) {
               return;
             }
             setConnectionDate(
-              selectedConnection.week ===
-                lastVisibleWeek
+              !nextConnection
                 ? {
                     year: nextYear ?? connectionDate.year,
                     week: 1,
                   }
                 : {
                     year: connectionDate.year,
-                    week: connectionDate.week + 1,
+                    week: nextConnection.week,
                   }
             );
             resetConnection();
           }}
-          disabled={isLastConnection || isCurrentWeek}
+          disabled={!canGoNext}
         >
           <NavigateNext />
         </IconButton>
