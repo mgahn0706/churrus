@@ -1,6 +1,7 @@
 import { MeetingType } from "../../types";
 
 export const MEETING_IDS = [
+  "2026-12",
   "2026-11",
   "2026-MOVE-FALL",
   "2026-10",
@@ -64,6 +65,29 @@ export const MEETING_IDS = [
 ] as const;
 
 export const MEETINGS: Record<string, MeetingType> = {
+  "2026-12": {
+    "id": "2026-12",
+    "title": "크리스마스",
+    "subtitle": "2026년 12월 정기모임",
+    "imageSource": "/image/quiz/meeting/2026-12.png",
+    "quizIds": [
+      "2026-12-1",
+      "2026-12-2",
+      "2026-12-3",
+      "2026-12-4",
+      "2026-12-5",
+      "2026-12-6",
+      "2026-12-7",
+      "2026-12-8",
+      "2026-12-9",
+      "2026-12-10"
+    ],
+    "date": {
+      "year": 2026,
+      "month": 12
+    }
+  },
+
   "2026-11": {
     "id": "2026-11",
     "title": "추러스능력시험",

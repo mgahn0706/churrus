@@ -1,6 +1,213 @@
 import { QuizType } from "../../types";
 
 export const QuizData: Record<string, QuizType[]> = {
+  "2026-12": [
+    {
+      "id": "2026-12-1",
+      "meetingId": "2026-12",
+      "quizNumber": 1,
+      "title": "크리스마스 카드",
+      "creators": [
+        "오수진"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-1.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-1-answer.png"
+      ],
+      "answer": "TREE",
+      "tags": [
+        "GEOMETRY",
+        "ENIGMATIC",
+        "EASY"
+      ]
+    },
+    {
+      "id": "2026-12-2",
+      "meetingId": "2026-12",
+      "quizNumber": 2,
+      "title": "어린이들에게 온 편지",
+      "creators": [
+        "임영진"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-2.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-2-answer.png"
+      ],
+      "answer": "DEER",
+      "tags": [
+        "EASY",
+        "WORD",
+        "ENIGMATIC"
+      ]
+    },
+    {
+      "id": "2026-12-3",
+      "meetingId": "2026-12",
+      "quizNumber": 3,
+      "title": "선물 분류 작업",
+      "creators": [
+        "김시영"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-3.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-3-answer.png"
+      ],
+      "answer": "socks",
+      "tags": [
+        "WORD",
+        "KNOWLEDGE"
+      ]
+    },
+    {
+      "id": "2026-12-4",
+      "meetingId": "2026-12",
+      "quizNumber": 4,
+      "title": "선물 나눠주기",
+      "creators": [
+        "안민규"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-4.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-4-answer.png"
+      ],
+      "answer": "santa",
+      "tags": [
+        "EASY",
+        "WORD",
+        "RIDDLE"
+      ]
+    },
+    {
+      "id": "2026-12-5",
+      "meetingId": "2026-12",
+      "quizNumber": 5,
+      "title": "선물 배달하기",
+      "creators": [
+        "정해찬"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-5.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-5-answer.png"
+      ],
+      "answer": "upstairs",
+      "tags": [
+        "EASY",
+        "WORD",
+        "META"
+      ]
+    },
+    {
+      "id": "2026-12-6",
+      "meetingId": "2026-12",
+      "quizNumber": 6,
+      "title": "산타의 선물 공장",
+      "creators": [
+        "고민우"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-6.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-6-answer.png"
+      ],
+      "answer": "손금",
+      "tags": [
+        "EASY",
+        "LATERAL_THINKING"
+      ]
+    },
+    {
+      "id": "2026-12-7",
+      "meetingId": "2026-12",
+      "quizNumber": 7,
+      "title": "NOT DEER",
+      "creators": [
+        "고우승"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-7.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-7-answer.png"
+      ],
+      "answer": "ION",
+      "tags": [
+        "WORD",
+        "PATTERN",
+        "RIDDLE"
+      ]
+    },
+    {
+      "id": "2026-12-8",
+      "meetingId": "2026-12",
+      "quizNumber": 8,
+      "title": "화난 산타",
+      "creators": [
+        "조준호"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-8.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-8-answer.png"
+      ],
+      "answer": "named",
+      "tags": [
+        "KNOWLEDGE"
+      ]
+    },
+    {
+      "id": "2026-12-9",
+      "meetingId": "2026-12",
+      "quizNumber": 9,
+      "title": "공포의 트리",
+      "creators": [
+        "권현수"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-9.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-9-answer.png"
+      ],
+      "answer": "귀신",
+      "tags": [
+        "WORD",
+        "PATTERN",
+        "ENIGMATIC"
+      ]
+    },
+    {
+      "id": "2026-12-10",
+      "meetingId": "2026-12",
+      "quizNumber": 10,
+      "title": "공테 감별사",
+      "creators": [
+        "정해찬"
+      ],
+      "quizImageSource": [
+        "/image/quiz/2026-12-10.png"
+      ],
+      "answerImageSource": [
+        "/image/quiz/2026-12-10-answer.png"
+      ],
+      "answer": "크람푸스",
+      "tags": [
+        "META"
+      ]
+    }
+  ],
+
   "2026-11": [
     {
       "id": "2026-11-1",
