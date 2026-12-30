@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
-import { scenarioCatalog, type ScenarioId } from "@/fixtures";
+import { allScenarios } from "@/fixtures";
 
-export const createScenarioMetadata = (id: ScenarioId): Metadata => {
-  const scenario = scenarioCatalog.find((candidate) => candidate.id === id);
+export const createScenarioMetadata = (id: (typeof allScenarios)[number]["id"]): Metadata => {
+  const scenario = allScenarios.find((candidate) => candidate.id === id);
 
   if (!scenario) {
     throw new Error(`Scenario not found: ${id}`);

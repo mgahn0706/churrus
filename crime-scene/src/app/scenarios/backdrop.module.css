@@ -1,0 +1,42 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  transition: color 700ms ease;
+  --bright: color-mix(in srgb, currentColor 82%, white);
+  --travel: 8%;
+}
+
+.light {
+  position: absolute;
+  inset: -12% 29% -12% -16%;
+  background:
+    radial-gradient(ellipse 50% 23% at 31% 16%, var(--bright), currentColor 34%, transparent 100%),
+    radial-gradient(ellipse 28% 63% at 19% 44%, currentColor, transparent),
+    radial-gradient(ellipse 52% 21% at 42% 89%, currentColor, transparent);
+  animation: beacon 6s ease-in-out infinite;
+}
+
+.light:nth-child(2) {
+  inset: -12% -16% -12% 29%;
+  scale: -1;
+  animation-delay: -3s;
+}
+
+@keyframes beacon {
+  0%, 100% {
+    opacity: 0.13;
+    transform: translateX(-4%);
+  }
+  50% {
+    opacity: 0.42;
+    transform: translateX(var(--travel));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop {
+    --travel: 0%;
+  }
+}

@@ -5,13 +5,14 @@ import { PlayArrowRounded, PeopleAlt, Search } from "@mui/icons-material";
 import { useState, useEffect, useRef, useCallback } from "react";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
-import { scenarioCatalog } from "@/fixtures";
+import { allScenarios } from "@/fixtures";
 import Header from "@/components/Header";
+import styles from "./backdrop.module.css";
 
 export default function Suspect() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const router = useRouter();
-  const current = scenarioCatalog[currentIndex];
+  const current = allScenarios[currentIndex];
   const creators = current.creators.filter(Boolean);
   const itemRefs = useRef<Array<HTMLDivElement | null>>([]);
   const listRef = useRef<HTMLDivElement | null>(null);
@@ -23,11 +24,12 @@ export default function Suspect() {
   };
 
   const handleSelect = useCallback(() => {
+    if (current.isInDevelopment) return;
     router.push(`/scenarios/scenario/${current.id}`);
-  }, [current.id, router]);
+  }, [current.id, current.isInDevelopment, router]);
 
   const changeIndex = useCallback((index: number) => {
-    const safeIndex = (index + scenarioCatalog.length) % scenarioCatalog.length;
+    const safeIndex = (index + allScenarios.length) % allScenarios.length;
     if (safeIndex === currentIndexRef.current) return;
     setCurrentIndex(safeIndex);
   }, []);
@@ -187,21 +189,10 @@ export default function Suspect() {
       >
         추러스 온라인 협동 크라임씬 시나리오
       </Typography>
-      {/* Ambient animated background */}
-      <Box
-        sx={{
-          position: "absolute",
-          inset: "-20%",
-          background: `
-              radial-gradient(600px circle at 20% 20%, ${current.color}33, transparent 55%),
-              radial-gradient(520px circle at 80% 30%, ${current.color}22, transparent 55%),
-              radial-gradient(520px circle at 30% 80%, ${current.color}2b, transparent 60%)
-            `,
-          filter: { xs: "none", md: "blur(24px)" },
-          zIndex: 0,
-          pointerEvents: "none",
-        }}
-      />
+      <div className={styles.backdrop} style={{ color: current.color }} aria-hidden="true">
+        <div className={styles.light} />
+        <div className={styles.light} />
+      </div>
 
       <Header />
 
@@ -271,7 +262,7 @@ export default function Suspect() {
                   pointerEvents: "none",
                 }}
               />
-              {scenarioCatalog.map((s, index) => {
+              {allScenarios.map((s, index) => {
                 const active = index === currentIndex;
 
                 return (
@@ -499,7 +490,11 @@ export default function Suspect() {
                   <Chip
                     size="small"
                     icon={<PeopleAlt />}
-                    label={`용의자 ${current.suspects.length}명`}
+                    label={
+                      current.isInDevelopment && !current.suspects.length
+                        ? "용의자 미정"
+                        : `용의자 ${current.suspects.length}명`
+                    }
                     sx={{
                       height: 28,
                       bgcolor: "rgba(5,9,15,0.48)",
@@ -520,7 +515,9 @@ export default function Suspect() {
                         ? "단서 탐색형"
                         : current.gameType === "INTERROGATION"
                         ? "용의자 신문형"
-                        : "키워드 검색형"
+                        : current.gameType === "TEXT"
+                        ? "키워드 검색형"
+                        : "형식 미정"
                     }
                     sx={{
                       height: 28,
@@ -581,8 +578,8 @@ export default function Suspect() {
               gap: 1.5,
               borderRadius: 5,
               p: { xs: 2, md: 2 },
-              background: "rgba(255,255,255,0.04)",
-              border: `1px solid ${current.color}33`,
+              background: "rgba(17,20,28,0.82)",
+              border: `1px solid ${current.color}66`,
               boxShadow: `0 18px 48px rgba(0,0,0,0.28)`,
               position: "relative",
               overflow: { xs: "visible", md: "hidden" },

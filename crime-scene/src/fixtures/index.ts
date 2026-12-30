@@ -24,11 +24,18 @@ import { boxSuspects, boxVictim } from "./box/suspects";
 import { paradeSuspects, paradeVictims } from "./parade/suspects";
 import { psychicSuspects, psychicVictim } from "./psychic/suspects";
 import { circusSuspects, circusVictim } from "./circus/suspects";
+import { cruiseSuspects, cruiseVictims } from "./cruise/suspects";
 
-const defineScenarioCatalog = <const T extends ScenarioSummary[]>(catalog: T) =>
-  catalog;
+type ScenarioDraft = Omit<ScenarioSummary, "gameType" | "isInDevelopment"> & {
+  gameType: null;
+  isInDevelopment: true;
+};
 
-export const scenarioCatalog = defineScenarioCatalog([
+const defineScenarioCatalog = <const T extends (ScenarioSummary | ScenarioDraft)[]>(
+  catalog: T
+) => catalog;
+
+export const allScenarios = defineScenarioCatalog([
   {
     title: "스타트업 살인사건",
     englishTitle: "Murder at the Startup",
@@ -315,7 +322,24 @@ export const scenarioCatalog = defineScenarioCatalog([
     victims: [circusVictim],
     color: "#991b1b",
   },
+  {
+    id: "cruise",
+    title: "크루즈 살인사건",
+    description: "",
+    histories: [],
+    englishTitle: "Murder on the Cruise Ship",
+    creators: ["안민규"],
+    gameType: null,
+    isInDevelopment: true,
+    backgroundImage: "/image/scenario/cruise/cruise-main.png",
+    places: ["수영장 및 선베드", "카지노", "식당", "무대"],
+    suspects: cruiseSuspects,
+    victims: cruiseVictims,
+    color: "#164E63",
+  },
 ]);
+
+export const scenarioCatalog = allScenarios.filter((item) => item.gameType !== null);
 
 export type ScenarioId = (typeof scenarioCatalog)[number]["id"];
 
