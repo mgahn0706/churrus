@@ -134,12 +134,13 @@ export default function MeetingCard({
         flexDirection="column"
         justifyContent="space-between"
         height={1}
+        flex={size === "medium" ? { xs: 1, md: "0 1 auto" } : undefined}
         minWidth={0}
       >
         <Box
           display="flex"
           flexDirection="column"
-          maxWidth={["200px", "300px", "500px"]}
+          maxWidth={size === "small" ? ["200px", "300px", "500px"] : { md: "500px" }}
           minWidth={0}
           width={1}
           sx={{ wordBreak: "keep-all" }}
